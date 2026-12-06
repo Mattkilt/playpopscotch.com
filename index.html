@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Popscotch™ · Checkers with playground superpowers</title>
+<meta name="description" content="Popscotch™ is a whimsical checkers game with playground superpowers. Hop, pop, don't stop! Coming soon to Android. Free coloring pages inside.">
+<meta property="og:title" content="Popscotch™ · Hop, pop, don't stop!">
+<meta property="og:description" content="Checkers with playground superpowers. Coming soon to Android.">
+<meta property="og:image" content="https://playpopscotch.com/img/share.png">
+<meta property="og:url" content="https://playpopscotch.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#8fd3ff">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Shown only when someone arrives from a coloring book QR code (?book=...) -->
+<div id="welcome">Thanks for coloring with us! Grab a <a href="#free">free bonus page</a> below.</div>
+
+<header class="hero">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="cloud c1" aria-hidden="true"></div>
+  <div class="cloud c2" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1 class="sr-only">Popscotch™</h1>
+    <div class="logo-box">
+      <img src="img/logo.webp" alt="Popscotch: Hop, pop, don't stop!" width="1100" height="354">
+      <span class="tm" aria-hidden="true">™</span>
+    </div>
+    <p class="subtitle fun">Checkers with playground superpowers.</p>
+    <p class="small">Hop your red checkers over the dark blocks, chain your jumps, and call in playground heroes with silly superpowers.</p>
+    <span class="soon" role="img" aria-label="Coming soon to Google Play">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M3.6 2.2 13.5 12l-9.9 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#60a5fa" d="m16.8 8.7-3.3 3.3L3.6 2.2l.2-.1 13 6.6z"/><path fill="#f87171" d="m16.8 15.3-13 6.6-.2-.1 9.9-9.8 3.3 3.3z"/><path fill="#fbbf24" d="M20.4 12c0 .5-.3 1-.8 1.2l-2.8 2.1-3.3-3.3 3.3-3.3 2.8 2.1c.5.2.8.7.8 1.2z"/></svg>
+      <span><small>Coming soon to</small><b>Google Play</b></span>
+    </span>
+    <a class="btn" href="#notify">Tell me when it's out</a>
+  </div>
+
+  <div class="asphalt" aria-hidden="true">
+    <div class="hop">
+      <div class="sq">1</div>
+      <div class="sq"><div class="checker"></div></div>
+      <div class="sq"><div class="block"></div></div>
+      <div class="pair"><div class="sq">4</div><div class="sq">5</div></div>
+      <div class="sq"><div class="block"></div></div>
+      <div class="sq"><div class="checker"></div></div>
+      <div class="sq">8</div>
+    </div>
+  </div>
+</header>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <h2>How it plays</h2>
+    <p class="lead">It's checkers you already know, with a twist on every turn.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="mini" aria-hidden="true"><div class="checker"></div><span class="arrow">↷</span><div class="block"></div></div>
+        <h3>Hop!</h3>
+        <p>Jump your red checkers over the dark blocks, just like checkers.</p>
+      </div>
+      <div class="card">
+        <div class="mini" aria-hidden="true"><div class="block pop"></div><div class="block pop" style="opacity:.55"></div></div>
+        <h3>Pop!</h3>
+        <p>Chain your jumps to pop a whole row of blocks in one go.</p>
+      </div>
+      <div class="card">
+        <div class="mini" aria-hidden="true"><div class="checker"></div><div class="checker"></div><div class="checker"></div></div>
+        <h3>Don't stop!</h3>
+        <p>More blocks keep coming. Crown Kings, climb levels and unlock new playgrounds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="crew" id="crew">
+  <div class="wrap">
+    <h2>Meet the crew</h2>
+    <p class="lead">Playground kids playing pretend. Each one has a special move.</p>
+    <div class="pogs">
+      <div class="pog"><img src="img/pog-knight.webp" alt="Knight on a stick horse" width="128" height="128" loading="lazy"><br><span>Knight</span></div>
+      <div class="pog"><img src="img/pog-ninja.webp" alt="Ninja in a homemade outfit" width="128" height="128" loading="lazy"><br><span>Ninja</span></div>
+      <div class="pog"><img src="img/pog-popper.webp" alt="Popper splashing in a paddling pool" width="128" height="128" loading="lazy"><br><span>Popper</span></div>
+      <div class="pog"><img src="img/pog-tugger.webp" alt="Tugger pulling a wagon" width="128" height="128" loading="lazy"><br><span>Tugger</span></div>
+      <div class="pog"><img src="img/pog-pusher.webp" alt="Pusher in football gear" width="128" height="128" loading="lazy"><br><span>Pusher</span></div>
+      <div class="pog"><img src="img/pog-king.webp" alt="King in a paper crown" width="128" height="128" loading="lazy"><br><span>King</span></div>
+      <div class="pog"><img src="img/pog-wizard.webp" alt="Mage with a sparkly wand" width="128" height="128" loading="lazy"><br><span>Mage</span></div>
+      <div class="pog"><img src="img/pog-sorcerer.webp" alt="Wizard with a star hat and cape" width="128" height="128" loading="lazy"><br><span>Wizard</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="books" id="books">
+  <div class="wrap">
+    <h2>Popscotch™ coloring books</h2>
+    <p class="lead">50 big pages in every book, one design per page so markers won't bleed through. Fun for kids and grown-ups.</p>
+    <div class="covers">
+      <div class="book"><img src="img/book-winter.webp" alt="Popscotch Winter Wonderland Coloring Book cover" width="600" height="784" loading="lazy"><h3>Winter Wonderland</h3><span class="tag">Coming soon to Amazon</span></div>
+      <div class="book"><img src="img/book-playground.webp" alt="Popscotch Playground Coloring Book cover" width="600" height="784" loading="lazy"><h3>Playground</h3><span class="tag">Coming soon to Amazon</span></div>
+      <div class="book"><img src="img/book-spooky.webp" alt="Popscotch Spooky Night Coloring Book cover" width="600" height="784" loading="lazy"><h3>Spooky Night</h3><span class="tag">Coming soon to Amazon</span></div>
+      <div class="book"><img src="img/book-cozy-knits.webp" alt="Popscotch Cozy Knits Coloring Book cover" width="600" height="784" loading="lazy"><h3>Cozy Knits</h3><span class="tag">Coming soon to Amazon</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="free" id="free">
+  <div class="wrap">
+    <h2>Free coloring pages</h2>
+    <p class="lead">Print one at home, on us. Each one is a full page from the books, sized for US Letter paper.</p>
+    <div class="sheets">
+      <div class="sheet"><a href="printables/popscotch-playground-coloring-page.pdf" download><img src="img/free-playground.webp" alt="Playground coloring page" width="420" height="560" loading="lazy"><br><span class="btn white">Playground</span></a></div>
+      <div class="sheet"><a href="printables/popscotch-winter-coloring-page.pdf" download><img src="img/free-winter.webp" alt="Winter Wonderland coloring page" width="420" height="560" loading="lazy"><br><span class="btn white">Winter Wonderland</span></a></div>
+      <div class="sheet"><a href="printables/popscotch-spooky-coloring-page.pdf" download><img src="img/free-spooky.webp" alt="Spooky Night coloring page" width="420" height="560" loading="lazy"><br><span class="btn white">Spooky Night</span></a></div>
+      <div class="sheet"><a href="printables/popscotch-cozy-knits-coloring-page.pdf" download><img src="img/free-cozy-knits.webp" alt="Cozy Knits coloring page" width="420" height="560" loading="lazy"><br><span class="btn white">Cozy Knits</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="notify" id="notify">
+  <div class="wrap">
+    <div class="box">
+      <h2>Be first to play</h2>
+      <p>Popscotch is almost ready for Android phones. Send us a quick email and we'll write back the day it lands on Google Play.</p>
+      <a class="btn" href="mailto:support@bigplaidwolf.com?subject=Tell%20me%20when%20Popscotch%20is%20out&amp;body=Hi!%20Please%20let%20me%20know%20when%20Popscotch%20is%20on%20Google%20Play.">Email me when it's out</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="img/big-plaid-wolf.webp" alt="Big Plaid Wolf" width="140" height="140" loading="lazy">
+  <p>Made by Big Plaid Wolf</p>
+  <p><a href="privacy/">Privacy policy</a> · <a href="mailto:support@bigplaidwolf.com">support@bigplaidwolf.com</a></p>
+  <p>Popscotch™ and “Hop, pop, don't stop!”™ are trademarks of Big Plaid Wolf. © 2026 Big Plaid Wolf. Google Play is a trademark of Google LLC.</p>
+</footer>
+
+<script>
+  // If the visitor came from a coloring book QR code (playpopscotch.com/?book=winter), say hi.
+  if (new URLSearchParams(location.search).has("book")) {
+    document.getElementById("welcome").classList.add("show");
+  }
+</script>
+</body>
+</html>

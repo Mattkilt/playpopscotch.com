@@ -1,0 +1,176 @@
+/* Popscotch website styles. Plain CSS, no build step. */
+@font-face {
+  font-family: "Fredoka";
+  src: url("fonts/Fredoka-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+:root {
+  --sky: #8fd3ff;
+  --sky-deep: #4fb3f0;
+  --sun: #ffd84d;
+  --red: #e23b3b;
+  --red-dark: #a91f24;
+  --ink: #1e2a4a;
+  --chalk: #fffdf6;
+  --asphalt: #3a3f4b;
+  --grass: #6cc24a;
+  --teal: #19b3b1;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--chalk);
+  line-height: 1.55;
+  font-size: 18px;
+}
+h1, h2, h3, .btn, .fun { font-family: "Fredoka", system-ui, sans-serif; font-weight: 600; }
+h2 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 0 0 .3em; text-align: center; }
+.lead { text-align: center; max-width: 34em; margin: 0 auto 1.6em; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+section { padding: 64px 0; }
+img { max-width: 100%; height: auto; }
+a { color: var(--red-dark); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Hero: sky, sun, clouds, chalk asphalt ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 48px 0 0;
+  background: linear-gradient(#bfe7ff, var(--sky) 55%, var(--sky-deep));
+}
+.sun {
+  position: absolute; top: -40px; right: -40px; width: 180px; height: 180px; border-radius: 50%;
+  background: var(--sun); box-shadow: 0 0 0 18px rgba(255,216,77,.35), 0 0 0 40px rgba(255,216,77,.18);
+}
+.cloud { position: absolute; background: #fff; border-radius: 60px; opacity: .9; }
+.cloud::before, .cloud::after { content: ""; position: absolute; background: #fff; border-radius: 50%; }
+.cloud.c1 { width: 140px; height: 40px; top: 60px; left: 6%; }
+.cloud.c1::before { width: 60px; height: 60px; top: -30px; left: 22px; }
+.cloud.c1::after { width: 44px; height: 44px; top: -20px; left: 70px; }
+.cloud.c2 { width: 110px; height: 34px; top: 150px; right: 12%; }
+.cloud.c2::before { width: 50px; height: 50px; top: -26px; left: 18px; }
+.cloud.c2::after { width: 36px; height: 36px; top: -16px; left: 58px; }
+
+.logo-box { position: relative; display: inline-block; max-width: min(86vw, 760px); }
+.logo-box img { display: block; width: 100%; filter: drop-shadow(0 6px 0 rgba(30,42,74,.18)); }
+.tm {
+  position: absolute; top: 6%; right: -1.2em; font-family: "Fredoka", sans-serif;
+  font-size: clamp(.9rem, 2.6vw, 1.5rem); color: var(--ink);
+}
+.subtitle { font-size: clamp(1.3rem, 4vw, 2rem); margin: 14px 0 6px; color: var(--ink); }
+.hero p.small { margin: 0 auto 22px; max-width: 30em; padding: 0 16px; }
+
+.btn {
+  display: inline-block; text-decoration: none; font-size: 1.15rem; color: var(--ink);
+  background: var(--sun); border: 3px solid var(--ink); border-radius: 999px;
+  padding: 12px 26px; margin: 6px; box-shadow: 0 5px 0 var(--ink);
+  transition: transform .08s, box-shadow .08s;
+}
+.btn:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--ink); }
+.btn.red { background: var(--red); color: #fff; }
+.btn.white { background: #fff; }
+.soon {
+  display: inline-flex; align-items: center; gap: 10px; background: #111; color: #fff;
+  border-radius: 14px; padding: 10px 18px; margin: 6px; border: 3px solid #fff;
+  box-shadow: 0 5px 0 rgba(0,0,0,.25); text-align: left; line-height: 1.15;
+}
+.soon small { display: block; font-size: .75rem; opacity: .8; letter-spacing: .04em; text-transform: uppercase; }
+.soon b { font-family: "Fredoka", sans-serif; font-size: 1.25rem; font-weight: 600; }
+.soon svg { width: 30px; height: 30px; }
+
+/* chalk hopscotch strip at the bottom of the hero */
+.asphalt {
+  margin-top: 40px; background: var(--asphalt); padding: 34px 0 30px; position: relative;
+  border-top: 10px solid var(--grass);
+}
+.hop { display: flex; justify-content: center; align-items: center; gap: 0; flex-wrap: nowrap; }
+.hop .sq {
+  width: 64px; height: 64px; border: 3px solid rgba(255,255,255,.85); margin: -1.5px;
+  display: grid; place-items: center; color: rgba(255,255,255,.9);
+  font-family: "Fredoka", sans-serif; font-size: 1.6rem; border-radius: 4px;
+}
+.hop .pair { display: flex; flex-direction: column; }
+.checker {
+  width: 46px; height: 46px; border-radius: 50%; background: var(--red);
+  box-shadow: inset 0 0 0 5px var(--red-dark), inset 0 0 0 9px var(--red), inset 0 0 0 11px rgba(255,255,255,.35), 0 4px 0 #7d1418;
+}
+.block {
+  width: 44px; height: 44px; border-radius: 6px; background: #2b2f38;
+  box-shadow: inset 0 0 0 3px #6b7280, 0 4px 0 #15171c;
+}
+.hop .sq .checker, .hop .sq .block { width: 42px; height: 42px; }
+
+/* ---------- Book welcome banner (shown when ?book= is in the link) ---------- */
+#welcome {
+  display: none; background: var(--sun); border-bottom: 3px solid var(--ink);
+  text-align: center; padding: 14px 16px; font-family: "Fredoka", sans-serif; font-size: 1.15rem;
+}
+#welcome.show { display: block; }
+
+/* ---------- Sticker cards ---------- */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+.card {
+  background: #fff; border: 3px solid var(--ink); border-radius: 22px; padding: 22px;
+  box-shadow: 0 7px 0 var(--ink); text-align: center;
+}
+.card:nth-child(odd) { transform: rotate(-1.2deg); }
+.card:nth-child(even) { transform: rotate(1deg); }
+.card h3 { font-size: 1.6rem; margin: 10px 0 4px; }
+.card p { margin: 0; }
+.mini { display: flex; justify-content: center; gap: 10px; align-items: center; height: 70px; }
+.arrow { font-size: 2rem; color: var(--teal); font-family: "Fredoka", sans-serif; }
+.pop { position: relative; }
+.pop::after { content: "POP!"; position: absolute; top: -18px; right: -26px; font-family: "Fredoka", sans-serif; color: var(--red); transform: rotate(14deg); font-size: 1rem; }
+
+.how { background: #fff4d6; }
+.crew { background: linear-gradient(#e9f7ff, #d6f0ff); }
+.pogs { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 18px; text-align: center; }
+.pog img { width: 128px; height: 128px; filter: drop-shadow(0 5px 0 rgba(30,42,74,.25)); transition: transform .15s; }
+.pog:hover img { transform: translateY(-6px) rotate(-4deg); }
+.pog span { display: inline-block; margin-top: 6px; background: var(--ink); color: #fff; border-radius: 999px; padding: 2px 14px; font-family: "Fredoka", sans-serif; font-size: 1rem; }
+
+/* ---------- Books ---------- */
+.books .covers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; }
+.book { text-align: center; }
+.book img { border-radius: 8px; border: 3px solid var(--ink); box-shadow: 0 8px 0 var(--ink); background: #fff; }
+.book h3 { margin: 14px 0 0; font-size: 1.25rem; }
+.tag { display: inline-block; font-size: .85rem; background: var(--teal); color: #fff; border-radius: 999px; padding: 2px 12px; margin-top: 4px; }
+
+/* ---------- Free printables ---------- */
+.free { background: #fff4d6; }
+.sheets { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 22px; text-align: center; }
+.sheet a { text-decoration: none; color: var(--ink); }
+.sheet img { background: #fff; border: 3px solid var(--ink); border-radius: 10px; padding: 8px; box-shadow: 0 6px 0 var(--ink); }
+.sheet .btn { font-size: 1rem; padding: 8px 18px; margin-top: 12px; }
+
+/* ---------- Notify ---------- */
+.notify { text-align: center; }
+.notify .box { background: var(--red); color: #fff; border: 3px solid var(--ink); border-radius: 26px; padding: 34px 22px; box-shadow: 0 8px 0 var(--ink); }
+.notify h2 { color: #fff; }
+
+/* ---------- Footer ---------- */
+footer { background: var(--asphalt); color: #e8ebf2; text-align: center; padding: 40px 20px 50px; font-size: .95rem; }
+footer img { width: 140px; }
+footer a { color: var(--sun); }
+footer p { margin: 8px auto; max-width: 40em; }
+
+/* ---------- Simple text pages (privacy) ---------- */
+.page { max-width: 760px; margin: 0 auto; padding: 30px 20px 60px; }
+.page h1 { font-size: 2.2rem; margin-bottom: .2em; }
+.page h2 { text-align: left; font-size: 1.35rem; margin-top: 1.6em; }
+.topbar { background: var(--sky); border-bottom: 3px solid var(--ink); padding: 10px 20px; text-align: center; }
+.topbar img { height: 54px; width: auto; }
+
+@media (max-width: 520px) {
+  body { font-size: 17px; }
+  section { padding: 48px 0; }
+  .hop .sq { width: 46px; height: 46px; font-size: 1.2rem; }
+  .hop .sq .checker, .hop .sq .block { width: 30px; height: 30px; }
+  .tm { right: -1em; }
+}
