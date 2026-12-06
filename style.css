@@ -186,3 +186,9 @@ footer p { margin: 8px auto; max-width: 40em; }
 .thanks { display: grid; gap: 16px; margin: 1em 0 2em; }
 .thanks .card { text-align: left; transform: none; }
 .thanks .card h3 { font-size: 1.3rem; margin: 0 0 4px; }
+.screens { display: flex; gap: 20px; justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 18px; margin-bottom: 8px; }
+.screens figure { margin: 0; flex: 0 0 auto; width: min(240px, 62vw); scroll-snap-align: center; text-align: center; }
+.screens img { display: block; width: 100%; border: 6px solid var(--ink); border-radius: 26px; box-shadow: 0 8px 0 rgba(30,42,74,.35); background: #000; }
+.screens figcaption { font-family: "Fredoka", sans-serif; margin-top: 10px; }
+.small-note { margin-bottom: 2em; }
+.screens figure:first-child { margin-left: auto; } .screens figure:last-child { margin-right: auto; }
