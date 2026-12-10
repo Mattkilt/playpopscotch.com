@@ -204,3 +204,10 @@ footer p { margin: 8px auto; max-width: 40em; }
   .pogs { grid-template-columns: repeat(2, 1fr); }
   .pogs.mystery { grid-template-columns: repeat(3, 1fr); }
 }
+/* Even rows for the other grids too: no card left alone on a row */
+.cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.books .covers, .sheets { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 860px) {
+  .cards { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; }
+  .books .covers, .sheets { grid-template-columns: repeat(2, 1fr); }
+}
