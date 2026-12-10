@@ -1,0 +1,3 @@
+Fredoka-SemiBold.ttf: Fredoka by The Fredoka Project Authors (Milena Brandao, Hafontia).
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
+Free to use, bundle and ship in the game; the font file itself may not be sold on its own.
