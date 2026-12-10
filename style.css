@@ -211,3 +211,13 @@ footer p { margin: 8px auto; max-width: 40em; }
   .cards { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; }
   .books .covers, .sheets { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Full-size pog gallery (/pogs/) */
+.page.wide { max-width: 1080px; }
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 18px; text-align: center; margin-top: 1.4em; }
+.bigpog { margin: 0; text-decoration: none; color: var(--ink); }
+.bigpog img { width: 100%; filter: drop-shadow(0 5px 0 rgba(30,42,74,.25)); }
+.bigpog figcaption, .bigpog span { display: block; margin-top: 6px; font-family: "Fredoka", sans-serif; font-size: 1.1rem; }
+.bigpog .btn { font-size: .95rem; padding: 6px 16px; margin-top: 8px; }
+.small-print { font-size: .9rem; opacity: .8; margin-top: 2.4em; }
+@media (max-width: 760px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
