@@ -1,0 +1,10 @@
+Copyright (c) 2026 Big Plaid Wolf. All rights reserved.
+
+This repository holds the files for the playpopscotch.com website. It is
+public only so the site can be hosted. No permission is given to copy,
+reuse, sell or redistribute any of its code, text, artwork, characters,
+coloring pages or logos, except for printing the free coloring pages for
+personal, at-home use.
+
+Popscotch(TM) and "Hop, pop, don't stop!"(TM) are trademarks of Big Plaid Wolf.
+The Fredoka font in fonts/ is under the SIL Open Font License (see fonts/FONT_LICENSE.txt).
