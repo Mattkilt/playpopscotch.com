@@ -197,3 +197,10 @@ footer p { margin: 8px auto; max-width: 40em; }
 .mystery .pog img { animation: wobble 3s ease-in-out infinite; }
 @keyframes wobble { 0%,100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
 @media (prefers-reduced-motion: reduce) { .mystery .pog img { animation: none; } }
+/* Even rows: 8 crew = 2 rows of 4, 6 secret crew = 1 row of 6 (phones: 2 per row / 3 per row) */
+.pogs { grid-template-columns: repeat(4, 1fr); }
+.pogs.mystery { grid-template-columns: repeat(6, 1fr); }
+@media (max-width: 760px) {
+  .pogs { grid-template-columns: repeat(2, 1fr); }
+  .pogs.mystery { grid-template-columns: repeat(3, 1fr); }
+}
