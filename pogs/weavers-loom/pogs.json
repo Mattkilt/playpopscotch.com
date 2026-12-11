@@ -1,0 +1,177 @@
+{
+"theme": "Weaver's Loom",
+"pogs": [
+{
+"stem": "knight",
+"label": "Knight look 1"
+},
+{
+"stem": "v2_knight",
+"label": "Knight look 2"
+},
+{
+"stem": "crowned_knight",
+"label": "Crowned Knight"
+},
+{
+"stem": "ninja",
+"label": "Ninja look 1"
+},
+{
+"stem": "v2_ninja",
+"label": "Ninja look 2"
+},
+{
+"stem": "crowned_ninja",
+"label": "Crowned Ninja"
+},
+{
+"stem": "popper",
+"label": "Popper look 1"
+},
+{
+"stem": "v2_popper",
+"label": "Popper look 2"
+},
+{
+"stem": "crowned_popper",
+"label": "Crowned Popper"
+},
+{
+"stem": "tugger",
+"label": "Tugger look 1"
+},
+{
+"stem": "v2_tugger",
+"label": "Tugger look 2"
+},
+{
+"stem": "crowned_tugger",
+"label": "Crowned Tugger"
+},
+{
+"stem": "pusher",
+"label": "Pusher look 1"
+},
+{
+"stem": "v2_pusher",
+"label": "Pusher look 2"
+},
+{
+"stem": "crowned_pusher",
+"label": "Crowned Pusher"
+},
+{
+"stem": "king",
+"label": "King look 1"
+},
+{
+"stem": "v2_king",
+"label": "King look 2"
+},
+{
+"stem": "crowned_king",
+"label": "Crowned King"
+},
+{
+"stem": "dozer",
+"label": "Dozer look 1"
+},
+{
+"stem": "v2_dozer",
+"label": "Dozer look 2"
+},
+{
+"stem": "k3_dozer",
+"label": "Dozer look 3"
+},
+{
+"stem": "crowned_dozer",
+"label": "Crowned Dozer"
+},
+{
+"stem": "flopper",
+"label": "Flopper look 1"
+},
+{
+"stem": "v2_flopper",
+"label": "Flopper look 2"
+},
+{
+"stem": "crowned_flopper",
+"label": "Crowned Flopper"
+},
+{
+"stem": "wrangler",
+"label": "Wrangler look 1"
+},
+{
+"stem": "v2_wrangler",
+"label": "Wrangler look 2"
+},
+{
+"stem": "crowned_wrangler",
+"label": "Crowned Wrangler"
+},
+{
+"stem": "samurai",
+"label": "Samurai look 1"
+},
+{
+"stem": "v2_samurai",
+"label": "Samurai look 2"
+},
+{
+"stem": "crowned_samurai",
+"label": "Crowned Samurai"
+},
+{
+"stem": "wizard",
+"label": "Mage look 1"
+},
+{
+"stem": "v2_wizard",
+"label": "Mage look 2"
+},
+{
+"stem": "crowned_wizard",
+"label": "Crowned Mage"
+},
+{
+"stem": "sorcerer",
+"label": "Wizard look 1"
+},
+{
+"stem": "v2_sorcerer",
+"label": "Wizard look 2"
+},
+{
+"stem": "crowned_sorcerer",
+"label": "Crowned Wizard"
+},
+{
+"stem": "teleporter",
+"label": "Starhopper look 1"
+},
+{
+"stem": "v2_teleporter",
+"label": "Starhopper look 2"
+},
+{
+"stem": "crowned_teleporter",
+"label": "Crowned Starhopper"
+},
+{
+"stem": "warper",
+"label": "Teleporter look 1"
+},
+{
+"stem": "v2_warper",
+"label": "Teleporter look 2"
+},
+{
+"stem": "crowned_warper",
+"label": "Crowned Teleporter"
+}
+]
+}
